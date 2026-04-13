@@ -1,4 +1,7 @@
 *.idea
 .idea
 home
-*__pycache__
+__pycache__/
+.env
+venv/
+db.sqlite3
